@@ -1,0 +1,19 @@
+{
+  "name": "indic-voice-to-chain",
+  "version": "1.0.0",
+  "description": "Indic Voice-to-Chain Micro-Bidding Market Boilerplate for Monad Blitz",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:monad": "hardhat run scripts/deploy.ts --network monadTestnet"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.18",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
